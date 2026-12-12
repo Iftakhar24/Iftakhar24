@@ -1,6 +1,8 @@
-**Hi, I am Iftakhar Mahmud 👋**
+<h1 align="center">Hi, I'm Iftakhar 👋</h1>
 
-### MERN Stack Developer | Aspiring Software Engineer
+<h3 align="center">
+  MERN Stack Developer | Aspiring Software Engineer
+</h3>
 
 I'm a Computer Science & Technology student with a strong interest in software development. Currently, I'm focused on MERN Stack development, building web applications, and strengthening my problem-solving skills.
 
