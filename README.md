@@ -1,4 +1,4 @@
-Hi, I am Iftakhar Mahmud 👋
+**Hi, I am Iftakhar Mahmud 👋**
 
 ### MERN Stack Developer | Aspiring Software Engineer
 
