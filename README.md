@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Iftakhar 👋</h1>
+<h1>Hi, I'm Iftakhar 👋</h1>
 
-<h3 align="center">
+<h3>
   MERN Stack Developer | Aspiring Software Engineer
 </h3>
 
